@@ -1,0 +1,6 @@
+{
+  "name": "Automobili Valmora",
+  "description": "Independent luxury automotive concept featuring an interactive 3D supercar showroom, scroll-driven aerodynamic storytelling, and private atelier commission enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
